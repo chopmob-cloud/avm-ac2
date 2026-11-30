@@ -281,3 +281,10 @@ builds. It affects the agent, which is the side this package is for.
 ## Licence
 
 Apache-2.0. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
+
+## Related
+
+<!-- related:begin -->
+- [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts argued from Algorand and Voi state proofs
+- [`avm-effectproof`](https://github.com/chopmob-cloud/avm-effectproof): application-effect proofs over Algorand and Voi inner transactions
+<!-- related:end -->
