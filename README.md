@@ -285,6 +285,14 @@ Apache-2.0. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **algorand** category — [browse the algorand category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aalgorand).
+
 - [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts argued from Algorand and Voi state proofs
 - [`avm-effectproof`](https://github.com/chopmob-cloud/avm-effectproof): application-effect proofs over Algorand and Voi inner transactions
+- [`avm-algo-voi-bridge`](https://github.com/chopmob-cloud/avm-algo-voi-bridge): Algorand to VOI Mainnet Bridge
+- [`avm-algovoi-falcon`](https://github.com/chopmob-cloud/avm-algovoi-falcon): Falcon-1024 (FIPS 206) keys and Algorand post-quantum accounts
+- [`avm-hbar-bridge-relayer`](https://github.com/chopmob-cloud/avm-hbar-bridge-relayer): Algorand ↔ Hedera treasury-model bridge relayer
+- [`avm-proofpack`](https://github.com/chopmob-cloud/avm-proofpack): Portable, offline-verifiable transaction evidence for Algorand and Voi, anchored in state proofs
+- [`avm-proofpack-ts`](https://github.com/chopmob-cloud/avm-proofpack-ts): Offline Algorand and Voi consensus verification primitives in TypeScript
+- [`avm-voi-algo-bridge`](https://github.com/chopmob-cloud/avm-voi-algo-bridge): VOI to Algorand Mainnet Bridge
 <!-- related:end -->
